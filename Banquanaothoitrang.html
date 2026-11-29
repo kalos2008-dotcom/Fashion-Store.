@@ -40,15 +40,15 @@
 
     <section class="container categories">
         <a href="#san-pham" class="cat-box" data-tab="clothes">
-            <img src="quan-ao.webp" alt="Quần áo thời trang">
+            <img src="images/quan-ao.webp" alt="Quần áo thời trang">
             <div class="cat-overlay"><h3>Quần Áo</h3></div>
         </a>
         <a href="#san-pham" class="cat-box" data-tab="shoes">
-            <img src="giay.avif" alt="Giày dép">
+            <img src="images/giay.avif" alt="Giày dép">
             <div class="cat-overlay"><h3>Giày Dép</h3></div>
         </a>
         <a href="#san-pham" class="cat-box" data-tab="accessories">
-            <img src="dongho.jpg" alt="Phụ kiện">
+            <img src="images/dongho.jpg" alt="Phụ kiện">
             <div class="cat-overlay"><h3>Phụ Kiện</h3></div>
         </a>
     </section>
@@ -182,7 +182,7 @@
         <div class="modal-box">
             <button type="button" class="modal-close" data-close="detailModal">&times;</button>
             <div class="detail-grid">
-                <img id="dImg" src="" alt="">
+                <img id="dImg" src="images/" alt="">
                 <div>
                     <span class="cat-label" id="dCat"></span>
                     <h3 id="dTitle"></h3>
@@ -294,7 +294,7 @@
                 <article class="card ${p.cat}" data-name="${p.name.toLowerCase()}">
                     <div class="card-img">
                         ${p.tag ? `<span class="tag ${p.sale ? 'sale' : ''}">${p.tag}</span>` : ''}
-                        <img src="${p.img}" alt="${p.name}">
+                        <img src="images/${p.img}" alt="${p.name}">
                     </div>
                     <div class="card-body">
                         <span class="cat-label">${p.catName}</span>
@@ -352,7 +352,7 @@
             $('cartList').innerHTML = cart.length
                 ? cart.map((x, i) => `
                     <div class="cart-item">
-                        <img src="${x.img}" alt="${x.name}">
+                        <img src="images/${x.img}" alt="${x.name}">
                         <div class="c-info"><h4>${x.name}</h4><span>${money(x.price)}</span></div>
                         <div class="qty-box">
                             <button type="button" onclick="stepQty(${i},-1)">-</button>

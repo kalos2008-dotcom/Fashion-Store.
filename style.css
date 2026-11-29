@@ -29,7 +29,7 @@ img { display:block; max-width:100%; }
 .cart-badge:hover, .search-form button:hover { background:var(--red); }
 
 /* Hero & Danh mục */
-.hero { background:linear-gradient(rgba(0,0,0,.55),rgba(0,0,0,.55)),url('quan-ao.webp') center/cover no-repeat; height:390px; display:flex; align-items:center; justify-content:center; text-align:center; color:var(--w); padding:20px; }
+.hero { background:linear-gradient(rgba(0,0,0,.55),rgba(0,0,0,.55)),url('images/quan-ao.webp') center/cover no-repeat; height:390px; display:flex; align-items:center; justify-content:center; text-align:center; color:var(--w); padding:20px; }
 .hero h1 { font-size:38px; text-transform:uppercase; letter-spacing:2px; margin-bottom:10px; animation:popIn .45s ease; }
 .hero p { max-width:580px; margin:0 auto 22px; color:#eee; }
 .btn-cta { display:inline-block; background:var(--red); color:var(--w); padding:11px 28px; border-radius:28px; font-weight:700; transition:.25s; }
