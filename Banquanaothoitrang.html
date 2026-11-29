@@ -1,516 +1,512 @@
 <!DOCTYPE html>
 <html lang="vi">
+
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>FASHION STORE - Thời Trang Quần Áo, Giày Dép & Phụ Kiện</title>
+    <meta name="theme-color" content="#111111">
+    <meta name="description" content="FASHION STORE - Thời trang tối giản, hiện đại.">
+
+    <title>FASHION STORE — Thời trang hiện đại</title>
+
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700;800&display=swap"
+        rel="stylesheet">
+
+    <link
+        href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Manrope:wght@400;500;600;700;800&display=swap"
+        rel="stylesheet">
+
     <link rel="stylesheet" href="style.css">
 </head>
+
 <body>
 
-    <header class="header">
-        <div class="container navbar">
-            <a href="#" class="logo">FASHION<span>STORE</span></a>
-            <nav class="nav-menu">
-                <a href="#">Trang chủ</a>
-                <a href="#san-pham" data-tab="clothes">Quần áo</a>
-                <a href="#san-pham" data-tab="shoes">Giày dép</a>
-                <a href="#san-pham" data-tab="accessories">Phụ kiện</a>
-                <a href="#gioi-thieu">Giới thiệu</a>
-                <a href="#lien-he">Liên hệ</a>
+    <!-- THÔNG BÁO -->
+    <div class="announcement">
+        BỘ SƯU TẬP MỚI 2026
+        <span>—</span>
+        GIAO HÀNG TOÀN QUỐC
+    </div>
+
+    <!-- THANH ĐIỀU HƯỚNG -->
+    <header class="site-header" id="top">
+        <div class="container nav-wrap">
+
+            <a class="logo" href="index.html" aria-label="FASHION STORE">
+                FASHION<span>STORE</span><i>.</i>
+            </a>
+
+            <button class="menu-toggle" id="menuToggle" aria-label="Mở menu điều hướng" aria-controls="mainNav"
+                aria-expanded="false" type="button">
+                <span></span>
+                <span></span>
+            </button>
+
+            <nav class="main-nav" id="mainNav" aria-label="Điều hướng chính">
+
+                <a href="index.html" class="nav-link active" aria-current="page">
+                    Trang chủ
+                </a>
+
+                <a href="trangcon/quanao.html" class="nav-link">
+                    Quần áo
+                </a>
+
+                <a href="trangcon/giaydep.html" class="nav-link">
+                    Giày dép
+                </a>
+
+                <a href="trangcon/phukien.html" class="nav-link">
+                    Phụ kiện
+                </a>
+
             </nav>
-            <div class="nav-actions">
-                <form class="search-form" id="searchForm" action="#san-pham">
-                    <input type="text" id="searchInput" placeholder="Tìm kiếm...">
-                    <button type="submit">Tìm</button>
+
+            <div class="nav-tools">
+
+                <form class="search-form" id="searchForm">
+                    <input id="searchInput" type="search" placeholder="Tìm sản phẩm..." aria-label="Tìm sản phẩm">
+
+                    <button type="submit" aria-label="Tìm kiếm">
+                        <svg viewBox="0 0 24 24" aria-hidden="true">
+                            <circle cx="10.8" cy="10.8" r="6.8"></circle>
+                            <path d="m16 16 5 5"></path>
+                        </svg>
+                    </button>
                 </form>
-                <button type="button" class="btn-sm" id="openPortalBtn">Tài khoản & Góp ý</button>
-                <button type="button" class="cart-badge" id="openCartBtn">Giỏ hàng (0)</button>
+
+                <button class="cart-trigger" id="openCartBtn" type="button" aria-label="Mở giỏ hàng">
+                    <svg viewBox="0 0 24 24" aria-hidden="true">
+                        <path d="M3 4h2l2.1 11.1a2 2 0 0 0 2 1.6h8.8a2 2 0 0 0 1.9-1.4L22 8H6"></path>
+                        <circle cx="10" cy="20" r="1"></circle>
+                        <circle cx="18" cy="20" r="1"></circle>
+                    </svg>
+
+                    <span>Giỏ hàng</span>
+                    <b id="cartCount">0</b>
+                </button>
+
             </div>
         </div>
     </header>
 
-    <section class="hero">
-        <div class="hero-content">
-            <h1>Thời Trang Hiện Đại 2026</h1>
-            <p>Quần áo, giày dép và phụ kiện tối giản, trẻ trung cho mọi phong cách.</p>
-            <a href="#san-pham" class="btn-cta">Khám Phá Ngay</a>
-        </div>
-    </section>
+    <main>
 
-    <section class="container categories">
-        <a href="#san-pham" class="cat-box" data-tab="clothes">
-            <img src="images/quan-ao.webp" alt="Quần áo thời trang">
-            <div class="cat-overlay"><h3>Quần Áo</h3></div>
-        </a>
-        <a href="#san-pham" class="cat-box" data-tab="shoes">
-            <img src="images/giay.avif" alt="Giày dép">
-            <div class="cat-overlay"><h3>Giày Dép</h3></div>
-        </a>
-        <a href="#san-pham" class="cat-box" data-tab="accessories">
-            <img src="images/dongho.jpg" alt="Phụ kiện">
-            <div class="cat-overlay"><h3>Phụ Kiện</h3></div>
-        </a>
-    </section>
+        <!-- HERO -->
+        <section class="hero">
 
-    <main id="san-pham" class="container products-section">
-        <div class="section-top">
-            <h2 class="section-title">Sản Phẩm Nổi Bật</h2>
-            <button type="button" class="btn-sm" id="openAddProdBtn">+ Thêm SP</button>
-        </div>
+            <div class="hero-shade"></div>
 
-        <input type="radio" name="filter" id="all" checked>
-        <input type="radio" name="filter" id="clothes">
-        <input type="radio" name="filter" id="shoes">
-        <input type="radio" name="filter" id="accessories">
+            <div class="hero-content container">
 
-        <div class="filter-tabs">
-            <label for="all">Tất cả</label>
-            <label for="clothes">Quần áo</label>
-            <label for="shoes">Giày dép</label>
-            <label for="accessories">Phụ kiện</label>
-        </div>
+                <p class="eyebrow hero-eyebrow">
+                    BỘ SƯU TẬP MỚI / 2026
+                </p>
 
-        <div class="product-grid" id="productGrid"></div>
+                <h1 class="hero-title">
+                    Đơn giản là<br>
+                    <em>phong cách.</em>
+                </h1>
+
+                <p class="hero-copy">
+                    Những thiết kế hiện đại, tinh giản và linh hoạt
+                    cho phong cách mỗi ngày.
+                </p>
+
+                <a class="button button-light hero-cta" href="#products">
+                    Khám phá bộ sưu tập
+                    <span>↗</span>
+                </a>
+
+            </div>
+
+            <div class="hero-index">
+                01 <span>/</span> 03
+            </div>
+
+            <div class="hero-vertical">
+                FASHION STORE — THỜI TRANG HẰNG NGÀY
+            </div>
+
+        </section>
+
+        <!-- DANH MỤC -->
+        <section class="category-section container" id="categories">
+
+            <div class="section-heading reveal">
+
+                <div>
+                    <p class="eyebrow">KHÁM PHÁ PHONG CÁCH</p>
+
+                    <h2>
+                        Khám phá <em>danh mục</em>
+                    </h2>
+                </div>
+
+                <p class="heading-note">
+                    Chọn phong cách phù hợp<br>
+                    với cá tính của bạn.
+                </p>
+
+            </div>
+
+            <div class="category-grid">
+
+                <!-- QUẦN ÁO -->
+                <a href="trangcon/quanao.html" class="category-card category-clothes reveal"
+                    aria-label="Khám phá danh mục quần áo">
+                    <img src="images/quan-ao.webp" alt="Bộ sưu tập quần áo" loading="lazy">
+
+                    <span class="category-shade"></span>
+
+                    <span class="category-number">
+                        01 / DANH MỤC
+                    </span>
+
+                    <span class="category-name">
+                        Quần áo <i>↗</i>
+                    </span>
+                </a>
+
+                <!-- GIÀY DÉP -->
+                <a href="trangcon/giaydep.html" class="category-card reveal" aria-label="Khám phá danh mục giày dép">
+                    <img src="images/giay.avif" alt="Bộ sưu tập giày dép" loading="lazy">
+
+                    <span class="category-shade"></span>
+
+                    <span class="category-number">
+                        02 / DANH MỤC
+                    </span>
+
+                    <span class="category-name">
+                        Giày dép <i>↗</i>
+                    </span>
+                </a>
+
+                <!-- PHỤ KIỆN -->
+                <a href="trangcon/phukien.html" class="category-card reveal" aria-label="Khám phá danh mục phụ kiện">
+                    <img src="images/dongho.jpg" alt="Bộ sưu tập phụ kiện" loading="lazy">
+
+                    <span class="category-shade"></span>
+
+                    <span class="category-number">
+                        03 / DANH MỤC
+                    </span>
+
+                    <span class="category-name">
+                        Phụ kiện <i>↗</i>
+                    </span>
+                </a>
+
+            </div>
+        </section>
+
+        <!-- SẢN PHẨM -->
+        <section class="products-section" id="products">
+
+            <div class="container">
+
+                <div class="section-heading product-heading reveal">
+
+                    <div>
+                        <p class="eyebrow">TUYỂN CHỌN DÀNH CHO BẠN</p>
+
+                        <h2>
+                            Sản phẩm <em>nổi bật</em>
+                        </h2>
+                    </div>
+
+                    <p class="heading-note">
+                        Các thiết kế được lựa chọn<br>
+                        cho tủ đồ hiện đại.
+                    </p>
+
+                </div>
+
+                <div class="product-toolbar reveal">
+
+                    <div class="filter-tabs" role="group" aria-label="Lọc sản phẩm">
+
+                        <button class="filter-btn active" data-filter="all" type="button">
+                            Tất cả <span>08</span>
+                        </button>
+
+                        <button class="filter-btn" data-filter="clothes" type="button">
+                            Quần áo
+                        </button>
+
+                        <button class="filter-btn" data-filter="shoes" type="button">
+                            Giày dép
+                        </button>
+
+                        <button class="filter-btn" data-filter="accessories" type="button">
+                            Phụ kiện
+                        </button>
+
+                    </div>
+
+                    <span class="result-count" id="resultCount">
+                        08 sản phẩm
+                    </span>
+
+                </div>
+
+                <div class="product-grid" id="productGrid" aria-live="polite"></div>
+
+                <p class="no-results" id="noResults" hidden>
+                    Không tìm thấy sản phẩm phù hợp.
+                </p>
+
+            </div>
+        </section>
+
+        <!-- GIỚI THIỆU -->
+        <section class="editorial">
+
+            <div class="editorial-image">
+                <img src="images/quan-ao.webp" alt="Phong cách thời trang tối giản" loading="lazy">
+            </div>
+
+            <div class="editorial-content reveal">
+
+                <p class="eyebrow">
+                    TỐI GIẢN NHƯNG TINH TẾ
+                </p>
+
+                <h2>
+                    Mặc ít hơn.<br>
+                    <em>Chất hơn.</em>
+                </h2>
+
+                <p>
+                    Chúng tôi tin rằng phong cách tốt bắt đầu từ
+                    những món đồ thiết yếu: dễ phối, bền đẹp và
+                    luôn phù hợp với bạn.
+                </p>
+
+                <a href="#products" class="text-link">
+                    Tìm phong cách của bạn
+                    <span>↗</span>
+                </a>
+
+            </div>
+        </section>
+
+        <!-- LỢI ÍCH -->
+        <section class="benefits container" id="about">
+
+            <div class="benefit reveal">
+                <span class="benefit-no">01</span>
+
+                <div>
+                    <h3>Chọn lọc chất lượng</h3>
+                    <p>Ưu tiên chất liệu và trải nghiệm sử dụng.</p>
+                </div>
+            </div>
+
+            <div class="benefit reveal">
+                <span class="benefit-no">02</span>
+
+                <div>
+                    <h3>Giao hàng toàn quốc</h3>
+                    <p>Miễn phí vận chuyển với đơn từ 500.000đ.</p>
+                </div>
+            </div>
+
+            <div class="benefit reveal">
+                <span class="benefit-no">03</span>
+
+                <div>
+                    <h3>Đổi trả trong 7 ngày</h3>
+                    <p>Hỗ trợ đổi size theo chính sách cửa hàng.</p>
+                </div>
+            </div>
+
+        </section>
+
     </main>
 
-    <section id="gioi-thieu" class="about-section">
-        <div class="container">
-            <h2 class="section-title">Giới Thiệu FASHION STORE</h2>
-            <p class="about-desc">Cửa hàng thời trang chú trọng chất liệu bền đẹp, dễ phối đồ hằng ngày và trải nghiệm mua sắm nhanh gọn.</p>
-            <div class="policy-grid">
-                <div class="policy-item"><h4>Giao Hàng Toàn Quốc</h4><p>Miễn phí ship từ 500.000đ</p></div>
-                <div class="policy-item"><h4>Đổi Trả 7 Ngày</h4><p>Hỗ trợ đổi size linh hoạt</p></div>
-                <div class="policy-item"><h4>Kiểm Tra Hàng</h4><p>Xem hàng trước khi thanh toán</p></div>
-            </div>
-        </div>
-    </section>
+    <!-- CHÂN TRANG -->
+    <footer class="footer">
 
-    <footer id="lien-he" class="footer">
-        <div class="container footer-grid">
+        <div class="container footer-main">
+
             <div>
-                <h3>FASHION STORE</h3>
-                <p>Quần áo, giày dép và phụ kiện phong cách hiện đại.</p>
+                <a class="logo footer-logo" href="index.html">
+                    FASHION<span>STORE</span><i>.</i>
+                </a>
+
+                <p>
+                    Thời trang thiết yếu.<br>
+                    Thiết kế dành cho phong cách riêng của bạn.
+                </p>
             </div>
+
             <div>
-                <h4>Danh Mục</h4>
-                <ul>
-                    <li><a href="#san-pham" data-tab="clothes">Quần áo</a></li>
-                    <li><a href="#san-pham" data-tab="shoes">Giày dép</a></li>
-                    <li><a href="#san-pham" data-tab="accessories">Phụ kiện</a></li>
-                </ul>
+                <p class="footer-label">DANH MỤC</p>
+
+                <a href="trangcon/quanao.html">Quần áo</a>
+                <a href="trangcon/giaydep.html">Giày dép</a>
+                <a href="trangcon/phukien.html">Phụ kiện</a>
             </div>
+
             <div>
-                <h4>Liên Hệ</h4>
-                <ul>
-                    <li>TP. Hồ Chí Minh, Việt Nam</li>
-                    <li>ĐT: 0123456789</li>
-                    <li>Email: cskh@fashionstore.vn</li>
-                </ul>
+                <p class="footer-label">LIÊN HỆ</p>
+
+                <span>TP. Hồ Chí Minh, Việt Nam</span>
+                <span>0123 456 789</span>
+                <span>cskh@fashionstore.vn</span>
             </div>
+
+            <div>
+                <p class="footer-label">CỬA HÀNG</p>
+
+                <a href="#about">Về chúng tôi</a>
+                <a href="#top">Chính sách mua hàng</a>
+                <a href="#top">Điều khoản sử dụng</a>
+            </div>
+
         </div>
-        <div class="footer-bottom">&copy; 2026 FASHION STORE. Luôn vì bạn.</div>
+
+        <div class="container footer-bottom">
+
+            <span>
+                © 2026 FASHION STORE. BẢN QUYỀN ĐƯỢC BẢO LƯU.
+            </span>
+
+            <a href="#top">
+                LÊN ĐẦU TRANG ↑
+            </a>
+
+        </div>
+
     </footer>
 
-    <!-- MODAL TÀI KHOẢN & GÓP Ý -->
-    <div class="modal-backdrop" id="portalModal">
-        <div class="modal-box narrow-box">
-            <button type="button" class="modal-close" data-close="portalModal">&times;</button>
-            <div class="tab-bar" id="portalTabs">
-                <button type="button" class="tab-btn active" data-pane="loginPane">Đăng nhập</button>
-                <button type="button" class="tab-btn" data-pane="registerPane">Đăng ký</button>
-                <button type="button" class="tab-btn" data-pane="passPane">Đổi mật khẩu</button>
-                <button type="button" class="tab-btn" data-pane="fbPane">Góp ý</button>
+    <!-- GIỎ HÀNG -->
+    <div class="modal-backdrop" id="cartModal" aria-hidden="true">
+
+        <section class="modal-panel cart-panel" role="dialog" aria-modal="true" aria-label="Giỏ hàng">
+
+            <button class="modal-close" data-close="cartModal" aria-label="Đóng" type="button">
+                ×
+            </button>
+
+            <p class="eyebrow">SẢN PHẨM ĐÃ CHỌN</p>
+
+            <h2>
+                Giỏ hàng <em>của bạn</em>
+            </h2>
+
+            <div class="cart-list" id="cartList"></div>
+
+            <div class="cart-summary">
+                <span>Tạm tính</span>
+                <strong id="cartTotal">0đ</strong>
             </div>
 
-            <form id="loginPane" class="pane active">
-                <label>Email</label><input type="email" id="loginEmail" placeholder="demo@fashionstore.vn" required>
-                <label>Mật khẩu</label><input type="password" id="loginPass" placeholder="123456" required>
-                <button type="submit" class="btn-main">Đăng Nhập</button>
-            </form>
+            <button class="button button-dark button-full" id="checkoutOpenBtn" type="button">
+                Tiến hành đặt hàng <span>→</span>
+            </button>
 
-            <form id="registerPane" class="pane">
-                <label>Họ tên</label><input type="text" id="regName" required>
-                <label>Email</label><input type="email" id="regEmail" required>
-                <label>Mật khẩu (>= 6 ký tự)</label><input type="password" id="regPass" minlength="6" required>
-                <button type="submit" class="btn-main">Đăng Ký</button>
-            </form>
-
-            <form id="passPane" class="pane">
-                <label>Mật khẩu cũ</label><input type="password" id="oldPass" required>
-                <label>Mật khẩu mới (>= 6 ký tự)</label><input type="password" id="newPass" minlength="6" required>
-                <label>Nhập lại mật khẩu mới</label><input type="password" id="confPass" minlength="6" required>
-                <button type="submit" class="btn-main">Đổi Mật Khẩu</button>
-            </form>
-
-            <div id="fbPane" class="pane">
-                <form id="fbForm">
-                    <label>Tên của bạn</label><input type="text" id="fbName" required>
-                    <label>Nội dung góp ý</label><textarea id="fbText" rows="3" required></textarea>
-                    <button type="submit" class="btn-main">Gửi Góp Ý</button>
-                </form>
-                <div id="fbList" class="fb-list"></div>
-            </div>
-
-            <div id="userStatus" class="user-status" style="display:none;">
-                <span id="userLabel"></span>
-                <button type="button" class="btn-sm" id="logoutBtn">Đăng xuất</button>
-            </div>
-        </div>
+        </section>
     </div>
 
-    <!-- MODAL THÊM SẢN PHẨM -->
-    <div class="modal-backdrop" id="addProdModal">
-        <div class="modal-box narrow-box">
-            <button type="button" class="modal-close" data-close="addProdModal">&times;</button>
-            <h3>Thêm Sản Phẩm</h3>
-            <form id="addProdForm">
-                <label>Tên sản phẩm</label><input type="text" id="pName" required>
-                <div class="row-2">
-                    <div><label>Danh mục</label><select id="pCat"><option value="clothes">Quần áo</option><option value="shoes">Giày dép</option><option value="accessories">Phụ kiện</option></select></div>
-                    <div><label>Giá (đ)</label><input type="number" id="pPrice" min="1000" required></div>
-                </div>
-                <label>File ảnh (vd: áothun.jpg)</label><input type="text" id="pImg" value="áothun.jpg" required>
-                <label>Mô tả</label><input type="text" id="pDesc" required>
-                <button type="submit" class="btn-main">Lưu Sản Phẩm</button>
-            </form>
-        </div>
-    </div>
+    <!-- THANH TOÁN -->
+    <div class="modal-backdrop" id="checkoutModal" aria-hidden="true">
 
-    <!-- MODAL CHI TIẾT -->
-    <div class="modal-backdrop" id="detailModal">
-        <div class="modal-box">
-            <button type="button" class="modal-close" data-close="detailModal">&times;</button>
-            <div class="detail-grid">
-                <img id="dImg" src="images/" alt="">
-                <div>
-                    <span class="cat-label" id="dCat"></span>
-                    <h3 id="dTitle"></h3>
-                    <div class="price" id="dPrice"></div>
-                    <p id="dDesc"></p>
-                    <label>Size</label>
-                    <select id="dSize"><option>S</option><option selected>M</option><option>L</option><option>XL</option></select>
-                    <button type="button" class="btn-main" id="dAddBtn">Thêm vào giỏ</button>
-                </div>
-            </div>
-        </div>
-    </div>
+        <section class="modal-panel checkout-panel" role="dialog" aria-modal="true" aria-label="Thông tin đặt hàng">
 
-    <!-- MODAL GIỎ HÀNG -->
-    <div class="modal-backdrop" id="cartModal">
-        <div class="modal-box narrow-box">
-            <button type="button" class="modal-close" data-close="cartModal">&times;</button>
-            <h3>Giỏ Hàng</h3>
-            <div id="cartList" class="cart-list"></div>
-            <div class="total-row"><span>Tổng tiền:</span><strong id="cartTotal">0đ</strong></div>
-            <button type="button" class="btn-main" id="toCheckoutBtn">Thanh Toán</button>
-        </div>
-    </div>
+            <button class="modal-close" data-close="checkoutModal" aria-label="Đóng" type="button">
+                ×
+            </button>
 
-    <!-- MODAL THANH TOÁN -->
-    <div class="modal-backdrop" id="checkoutModal">
-        <div class="modal-box narrow-box">
-            <button type="button" class="modal-close" data-close="checkoutModal">&times;</button>
-            <h3>Thanh Toán</h3>
+            <p class="eyebrow">HOÀN TẤT ĐẶT HÀNG</p>
+
+            <h2>
+                Thông tin <em>giao hàng</em>
+            </h2>
+
             <form id="checkoutForm">
-                <label>Họ tên người nhận</label><input type="text" id="cName" required>
-                <div class="row-2">
-                    <div><label>Số điện thoại</label><input type="tel" id="cPhone" required></div>
-                    <div><label>Tỉnh/Thành</label><input type="text" id="cCity" required></div>
-                </div>
-                <label>Địa chỉ</label><input type="text" id="cAddr" required>
 
-                <label>Hình thức thanh toán</label>
-                <div class="pay-row">
-                    <label class="pay-card active"><input type="radio" name="pay" value="COD" checked> Tiền mặt (COD)</label>
-                    <label class="pay-card"><input type="radio" name="pay" value="CARD"> Thẻ ngân hàng</label>
-                </div>
+                <label for="customerName">Họ và tên</label>
 
-                <div id="cardBox" class="card-box" style="display:none;">
-                    <label>Số thẻ</label><input type="text" id="cardNum" maxlength="19" placeholder="1234 5678 9012 3456">
-                    <label>Tên chủ thẻ</label><input type="text" id="cardHolder" placeholder="NGUYEN VAN A">
-                    <div class="row-2">
-                        <div><label>Hết hạn (MM/YY)</label><input type="text" id="cardExp" maxlength="5" placeholder="12/28"></div>
-                        <div><label>CVV</label><input type="password" id="cardCvv" maxlength="4" placeholder="123"></div>
+                <input id="customerName" name="name" autocomplete="name" required>
+
+                <div class="form-row">
+
+                    <div>
+                        <label for="customerPhone">Số điện thoại</label>
+
+                        <input id="customerPhone" name="phone" type="tel" autocomplete="tel" pattern="[0-9+ .-]{9,15}"
+                            required>
                     </div>
+
+                    <div>
+                        <label for="customerCity">Tỉnh / Thành phố</label>
+
+                        <input id="customerCity" name="city" required>
+                    </div>
+
                 </div>
 
-                <div class="total-row"><span>Thanh toán:</span><strong id="payTotal">0đ</strong></div>
-                <button type="submit" class="btn-main">Xác Nhận Mua Hàng</button>
+                <label for="customerAddress">
+                    Địa chỉ nhận hàng
+                </label>
+
+                <input id="customerAddress" name="address" autocomplete="street-address" required>
+
+                <div class="checkout-total">
+                    <span>Tổng thanh toán</span>
+                    <strong id="checkoutTotal">0đ</strong>
+                </div>
+
+                <p class="cod-note">
+                    Hình thức thanh toán: Tiền mặt khi nhận hàng (COD).
+                </p>
+
+                <button class="button button-dark button-full" type="submit">
+                    Xác nhận đặt hàng <span>→</span>
+                </button>
+
             </form>
-        </div>
+        </section>
     </div>
 
-    <!-- MODAL HÓA ĐƠN -->
-    <div class="modal-backdrop" id="receiptModal">
-        <div class="modal-box narrow-box center-box">
-            <div class="check-circle">&#10003;</div>
-            <h3>Đặt Hàng Thành Công!</h3>
-            <div id="receiptBody" class="receipt-box"></div>
-            <button type="button" class="btn-main" data-close="receiptModal">Tiếp Tục Mua Sắm</button>
-        </div>
+    <!-- XÁC NHẬN ĐƠN HÀNG -->
+    <div class="modal-backdrop" id="receiptModal" aria-hidden="true">
+
+        <section class="modal-panel receipt-panel" role="dialog" aria-modal="true" aria-label="Đặt hàng thành công">
+
+            <div class="success-mark">✓</div>
+
+            <p class="eyebrow">ĐƠN HÀNG ĐÃ XÁC NHẬN</p>
+
+            <h2>
+                Đặt hàng <em>thành công</em>
+            </h2>
+
+            <div id="receiptContent" class="receipt-content"></div>
+
+            <button class="button button-dark button-full" data-close="receiptModal" type="button">
+                Tiếp tục mua sắm
+            </button>
+
+        </section>
     </div>
 
-    <div class="toast" id="toast"></div>
+    <!-- THÔNG BÁO -->
+    <div class="toast" id="toast" role="status"></div>
 
-    <script>
-        const K = { prod: 'fs_p', cart: 'fs_c', users: 'fs_u', user: 'fs_cur_u', fb: 'fs_fb' };
-        const INIT_PROD = [
-            { id:1, cat:'clothes', catName:'Quần áo', tag:'Mới', sale:0, name:'Áo Khoác Bomber Streetwear', price:550000, old:780000, img:'boomberstreetwear.webp', desc:'Áo khoác gió 2 lớp form rộng phong cách Streetwear.' },
-            { id:2, cat:'shoes', catName:'Giày dép', tag:'-20%', sale:1, name:'Giày Sneaker Trắng Cổ Thấp', price:792000, old:990000, img:'whitesneaker.webp', desc:'Sneaker trắng dễ phối đồ, đế êm chống trượt.' },
-            { id:3, cat:'accessories', catName:'Phụ kiện', tag:'', sale:0, name:'Kính Mát Gọng Kim Loại', price:320000, old:0, img:'kinhmat.webp', desc:'Chống tia UV400, gọng kim loại gọn nhẹ.' },
-            { id:4, cat:'clothes', catName:'Quần áo', tag:'', sale:0, name:'Áo Thun Oversize Cotton 100%', price:120000, old:0, img:'áothun.jpg', desc:'Cotton thoáng mát, form rộng thoải mái.' },
-            { id:5, cat:'shoes', catName:'Giày dép', tag:'Hot', sale:0, name:'Giày Thể Thao', price:650000, old:0, img:'giaythethao.webp', desc:'Thoáng khí, đàn hồi tốt khi di chuyển.' },
-            { id:6, cat:'accessories', catName:'Phụ kiện', tag:'-15%', sale:1, name:'Đồng Hồ Dây Da Tối Giản', price:595000, old:700000, img:'donghoda.jpg', desc:'Thiết kế tối giản, dây da mềm ôm tay.' },
-            { id:7, cat:'clothes', catName:'Quần áo', tag:'', sale:0, name:'Quần Jeans Ống Rộng Xanh Đậm', price:300000, old:0, img:'quanjean.webp', desc:'Denim đứng phom, ống rộng trẻ trung.' },
-            { id:8, cat:'accessories', catName:'Phụ kiện', tag:'', sale:0, name:'Túi Đeo Chéo Vải Canvas', price:180000, old:0, img:'tuideocheo.webp', desc:'Vải canvas dày dặn, tiện lợi đựng đồ cá nhân.' }
-        ];
+    <!-- THƯ VIỆN HIỆU ỨNG -->
+    <script src="https://cdn.jsdelivr.net/npm/gsap@3.14.2/dist/gsap.min.js"></script>
 
-        const load = (k, d) => JSON.parse(localStorage.getItem(k) || 'null') ?? d;
-        const save = (k, v) => localStorage.setItem(k, JSON.stringify(v));
-        const money = n => Number(n).toLocaleString('vi-VN') + 'đ';
+    <script src="https://cdn.jsdelivr.net/npm/gsap@3.14.2/dist/ScrollTrigger.min.js"></script>
 
-        let products = load(K.prod, INIT_PROD);
-        let cart = load(K.cart, []);
-        let users = load(K.users, [{ name:'Khách Demo', email:'demo@fashionstore.vn', pass:'123456' }]);
-        let curUser = load(K.user, null);
-        let feedbacks = load(K.fb, []);
-        let pickedProd = null, tTimer;
+    <!-- JAVASCRIPT CHÍNH -->
+    <script src="script.js"></script>
 
-        const $ = id => document.getElementById(id);
-        const openM = id => $(id).classList.add('active');
-        const closeM = id => $(id).classList.remove('active');
-
-        function toast(msg, type = 'ok') {
-            const el = $('toast');
-            el.textContent = msg;
-            el.className = 'toast show ' + type;
-            clearTimeout(tTimer);
-            tTimer = setTimeout(() => el.classList.remove('show'), 2200);
-        }
-
-        function renderProd() {
-            $('productGrid').innerHTML = products.map(p => `
-                <article class="card ${p.cat}" data-name="${p.name.toLowerCase()}">
-                    <div class="card-img">
-                        ${p.tag ? `<span class="tag ${p.sale ? 'sale' : ''}">${p.tag}</span>` : ''}
-                        <img src="images/${p.img}" alt="${p.name}">
-                    </div>
-                    <div class="card-body">
-                        <span class="cat-label">${p.catName}</span>
-                        <h3>${p.name}</h3>
-                        <div class="price-box">
-                            <span class="price">${money(p.price)}</span>
-                            ${p.old ? `<span class="old">${money(p.old)}</span>` : ''}
-                        </div>
-                        <div class="card-btns">
-                            <button type="button" class="btn-sec" onclick="viewDetail(${p.id})">Chi tiết</button>
-                            <button type="button" class="btn-add" onclick="addCart(${p.id})">Thêm vào giỏ</button>
-                        </div>
-                    </div>
-                </article>
-            `).join('');
-        }
-
-        window.viewDetail = id => {
-            const p = products.find(x => x.id === id);
-            if (!p) return;
-            pickedProd = p;
-            $('dImg').src = p.img; $('dCat').textContent = p.catName;
-            $('dTitle').textContent = p.name; $('dPrice').textContent = money(p.price);
-            $('dDesc').textContent = p.desc;
-            openM('detailModal');
-        };
-
-        window.addCart = (id, size = '') => {
-            const p = products.find(x => x.id === id);
-            if (!p) return;
-            const label = size ? `${p.name} (${size})` : p.name;
-            const found = cart.find(x => x.name === label);
-            found ? found.qty++ : cart.push({ name: label, price: p.price, img: p.img, qty: 1 });
-            save(K.cart, cart);
-            renderCart();
-            $('openCartBtn').classList.remove('bump');
-            void $('openCartBtn').offsetWidth;
-            $('openCartBtn').classList.add('bump');
-            toast(`Đã thêm "${label}" vào giỏ!`);
-        };
-
-        window.stepQty = (i, d) => {
-            cart[i].qty += d;
-            if (cart[i].qty <= 0) cart.splice(i, 1);
-            save(K.cart, cart);
-            renderCart();
-        };
-
-        function renderCart() {
-            const qty = cart.reduce((s, x) => s + x.qty, 0);
-            const sum = cart.reduce((s, x) => s + x.price * x.qty, 0);
-            $('openCartBtn').textContent = `Giỏ hàng (${qty})`;
-            $('cartTotal').textContent = money(sum);
-            $('payTotal').textContent = money(sum);
-            $('cartList').innerHTML = cart.length
-                ? cart.map((x, i) => `
-                    <div class="cart-item">
-                        <img src="images/${x.img}" alt="${x.name}">
-                        <div class="c-info"><h4>${x.name}</h4><span>${money(x.price)}</span></div>
-                        <div class="qty-box">
-                            <button type="button" onclick="stepQty(${i},-1)">-</button>
-                            <span>${x.qty}</span>
-                            <button type="button" onclick="stepQty(${i},1)">+</button>
-                            <button type="button" onclick="stepQty(${i},-999)">&times;</button>
-                        </div>
-                    </div>`).join('')
-                : '<p class="empty">Giỏ hàng trống.</p>';
-        }
-
-        function renderUser() {
-            $('openPortalBtn').textContent = curUser ? `Chào, ${curUser.name.split(' ').pop()}` : 'Tài khoản & Góp ý';
-            $('userStatus').style.display = curUser ? 'flex' : 'none';
-            if (curUser) {
-                $('userLabel').textContent = `${curUser.name} (${curUser.email})`;
-                if (!$('cName').value) $('cName').value = curUser.name;
-            }
-        }
-
-        function renderFb() {
-            $('fbList').innerHTML = feedbacks.slice(-3).reverse().map(f =>
-                `<div class="fb-item"><strong>${f.name}</strong>: ${f.text}</div>`
-            ).join('');
-        }
-
-        $('dAddBtn').onclick = () => {
-            if (!pickedProd) return;
-            addCart(pickedProd.id, $('dSize').value);
-            closeM('detailModal');
-        };
-
-        $('openPortalBtn').onclick = () => openM('portalModal');
-        $('openCartBtn').onclick = () => openM('cartModal');
-        $('openAddProdBtn').onclick = () => openM('addProdModal');
-        $('toCheckoutBtn').onclick = () => {
-            if (!cart.length) return toast('Giỏ hàng đang trống!', 'warn');
-            closeM('cartModal'); openM('checkoutModal');
-        };
-
-        document.querySelectorAll('[data-close]').forEach(b => b.onclick = () => closeM(b.dataset.close));
-        document.querySelectorAll('.modal-backdrop').forEach(m => m.onclick = e => { if (e.target === m) m.classList.remove('active'); });
-
-        document.querySelectorAll('#portalTabs .tab-btn').forEach(btn => {
-            btn.onclick = () => {
-                document.querySelectorAll('#portalTabs .tab-btn').forEach(x => x.classList.remove('active'));
-                document.querySelectorAll('.pane').forEach(x => x.classList.remove('active'));
-                btn.classList.add('active');
-                $(btn.dataset.pane).classList.add('active');
-            };
-        });
-
-        $('loginForm' in window ? 'loginForm' : 'loginPane').onsubmit = e => {
-            e.preventDefault();
-            const u = users.find(x => x.email === $('loginEmail').value.trim().toLowerCase() && x.pass === $('loginPass').value);
-            if (!u) return toast('Sai email hoặc mật khẩu!', 'warn');
-            curUser = { name: u.name, email: u.email };
-            save(K.user, curUser); renderUser(); e.target.reset(); closeM('portalModal');
-            toast(`Xin chào ${u.name}!`);
-        };
-
-        $('registerPane').onsubmit = e => {
-            e.preventDefault();
-            const email = $('regEmail').value.trim().toLowerCase();
-            if (users.some(x => x.email === email)) return toast('Email đã tồn tại!', 'warn');
-            const u = { name: $('regName').value.trim(), email, pass: $('regPass').value };
-            users.push(u); save(K.users, users);
-            curUser = { name: u.name, email: u.email }; save(K.user, curUser);
-            renderUser(); e.target.reset(); closeM('portalModal'); toast('Đăng ký thành công!');
-        };
-
-        $('passPane').onsubmit = e => {
-            e.preventDefault();
-            if (!curUser) return toast('Hãy đăng nhập trước!', 'warn');
-            const idx = users.findIndex(x => x.email === curUser.email);
-            if (users[idx].pass !== $('oldPass').value) return toast('Mật khẩu cũ sai!', 'warn');
-            if ($('newPass').value !== $('confPass').value) return toast('Xác nhận mật khẩu không khớp!', 'warn');
-            users[idx].pass = $('newPass').value; save(K.users, users);
-            e.target.reset(); toast('Đổi mật khẩu thành công!');
-        };
-
-        $('logoutBtn').onclick = () => { curUser = null; localStorage.removeItem(K.user); renderUser(); toast('Đã đăng xuất.'); };
-
-        $('fbForm').onsubmit = e => {
-            e.preventDefault();
-            feedbacks.push({ name: $('fbName').value.trim(), text: $('fbText').value.trim() });
-            save(K.fb, feedbacks); renderFb(); e.target.reset(); toast('Đã gửi góp ý!');
-        };
-
-        $('addProdForm').onsubmit = e => {
-            e.preventDefault();
-            const cat = $('pCat').value;
-            const map = { clothes:'Quần áo', shoes:'Giày dép', accessories:'Phụ kiện' };
-            products.push({ id: Date.now(), cat, catName: map[cat], tag:'Mới', sale:0, name:$('pName').value.trim(), price:Number($('pPrice').value), old:0, img:$('pImg').value.trim(), desc:$('pDesc').value.trim() });
-            save(K.prod, products); renderProd(); e.target.reset(); $('pImg').value = 'áothun.jpg';
-            closeM('addProdModal'); toast('Đã thêm sản phẩm!');
-        };
-
-        document.querySelectorAll('input[name="pay"]').forEach(r => {
-            r.onchange = () => {
-                const isCard = r.value === 'CARD';
-                $('cardBox').style.display = isCard ? 'block' : 'none';
-                document.querySelectorAll('.pay-card').forEach((lbl, i) => lbl.classList.toggle('active', i === (isCard ? 1 : 0)));
-            };
-        });
-
-        $('cardNum').oninput = e => {
-            const d = e.target.value.replace(/\D/g, '').slice(0, 16);
-            e.target.value = d.replace(/(\d{4})(?=\d)/g, '$1 ');
-        };
-        $('cardExp').oninput = e => {
-            const d = e.target.value.replace(/\D/g, '').slice(0, 4);
-            e.target.value = d.length >= 3 ? d.slice(0, 2) + '/' + d.slice(2) : d;
-        };
-
-        $('checkoutForm').onsubmit = e => {
-            e.preventDefault();
-            if (!cart.length) return toast('Giỏ hàng trống!', 'warn');
-            const method = document.querySelector('input[name="pay"]:checked').value;
-            let payText = 'Tiền mặt (COD)';
-            if (method === 'CARD') {
-                const raw = $('cardNum').value.replace(/\s/g, '');
-                if (raw.length < 12 || !/^\d{2}\/\d{2}$/.test($('cardExp').value) || $('cardCvv').value.length < 3) {
-                    return toast('Thông tin thẻ chưa hợp lệ!', 'warn');
-                }
-                payText = `Thẻ (•••• ${raw.slice(-4)})`;
-            }
-            const total = cart.reduce((s, x) => s + x.price * x.qty, 0);
-            const code = 'FS' + Math.floor(100000 + Math.random() * 900000);
-            $('receiptBody').innerHTML = `
-                <p><b>Mã đơn:</b> ${code}</p>
-                <p><b>Khách hàng:</b> ${$('cName').value} (${$('cPhone').value})</p>
-                <p><b>Địa chỉ:</b> ${$('cAddr').value}, ${$('cCity').value}</p>
-                <p><b>Thanh toán:</b> ${payText}</p>
-                <ul>${cart.map(x => `<li>${x.name} x${x.qty} — <b>${money(x.price * x.qty)}</b></li>`).join('')}</ul>
-                <div class="total-row"><span>Tổng cộng:</span><strong>${money(total)}</strong></div>
-            `;
-            cart = []; save(K.cart, cart); renderCart();
-            e.target.reset(); $('cardBox').style.display = 'none';
-            closeM('checkoutModal'); openM('receiptModal'); toast(`Đặt hàng thành công (${code})!`);
-        };
-
-        document.querySelectorAll('[data-tab]').forEach(el => {
-            el.onclick = () => { $(el.dataset.tab).checked = true; };
-        });
-
-        $('searchForm').onsubmit = e => {
-            e.preventDefault(); $('all').checked = true;
-            const kw = $('searchInput').value.trim().toLowerCase();
-            document.querySelectorAll('.card').forEach(c => c.style.display = c.dataset.name.includes(kw) ? 'flex' : 'none');
-            $('san-pham').scrollIntoView({ behavior: 'smooth' });
-        };
-
-        document.querySelectorAll('.filter-tabs label').forEach(l => {
-            l.onclick = () => { $('searchInput').value = ''; document.querySelectorAll('.card').forEach(c => c.style.display = ''); };
-        });
-
-        renderProd(); renderCart(); renderUser(); renderFb();
-    </script>
 </body>
+
 </html>
